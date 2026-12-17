@@ -24,9 +24,11 @@ nav{position:sticky;top:0;z-index:5;background:#08343b}
 nav .wrap{display:flex;gap:22px;overflow-x:auto;padding-block:12px;white-space:nowrap}
 nav a{color:#cfe6e8;text-decoration:none;font-size:15px;flex:none}
 nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
+nav a.active{background:#fff;color:#0b4650;font-weight:800;border-radius:999px;padding:2px 12px;margin:-2px -12px;text-decoration:none}
+nav a.active+a{margin-left:12px}
 @media(max-width:900px){nav{position:static}}
 .hero{background:var(--deep);color:#fff;padding:60px 0 48px}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:36px;align-items:start}
 .hero h1{font-size:clamp(46px,7vw,72px);font-weight:800;letter-spacing:.12em}
 .hero .en{color:#8fd0d6;letter-spacing:.3em;margin-top:6px}
 .hero .tag{font-size:clamp(19px,2.4vw,24px);font-weight:700;margin-top:22px}
@@ -123,7 +125,7 @@ footer .grid .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,25
 <div style="background:#fff;border-bottom:4px solid #0b4650;font-family:'Malgun Gothic','맑은 고딕','Noto Sans KR',sans-serif">
   <div style="max-width:1180px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
     <a href="../" style="color:#16202c;text-decoration:none;font-size:15px">← 메인 화면</a>
-    <span style="color:#0b4650;font-weight:800;font-size:22px">박용 포트폴리오</span>
+    <span style="color:#0b4650;font-weight:800;font-size:22px">포트폴리오</span>
     <a href="../resume/" style="color:#16202c;text-decoration:none;font-size:15px">이력서 보기 →</a>
   </div>
 </div>
@@ -135,12 +137,6 @@ footer .grid .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,25
     <p class="tag">기획 · 개발 · 생산 · 품질 · 수출입까지<br>제품의 전 과정을 책임지는 제조·개발 전문가</p>
     <div class="stat"><span>총 경력 19년 2개월</span><span>OEM · ODM · Retail</span><span>개발 15년 · 생산 10년 · PM 5년</span></div>
     <p class="ct"><span>HP <a href="tel:010-2335-7207">010-2335-7207</a></span><span><a href="mailto:parkyong@live.co.kr">parkyong@live.co.kr</a></span></p>
-  </div>
-  <div class="hp">
-    <img src="img/lgcam.webp" alt="보안카메라">
-    <img src="img/pccase.webp" alt="PC Case">
-    <img src="img/cam.webp" alt="보안카메라">
-    <img src="img/food.webp" alt="음식물처리기">
   </div>
 </div></header>
 
@@ -375,6 +371,17 @@ document.getElementById('ph2').innerHTML=st([
  ['8','양산 검증','Test Production · DR2 · 1차 SOP · 품질검사 규격'],
  ['9','양산 승인','PP 시험생산 · MP 승인 · 생산 Jig · 제조원가 확정']]);
 }
+</script>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('nav a[href^="#"]'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))}).filter(Boolean);
+  var lock=0;
+  function set(id){links.forEach(function(a){var on=a.getAttribute('href')==='#'+id;a.classList.toggle('active',on);if(on){a.setAttribute('aria-current','true');a.scrollIntoView({block:'nearest',inline:'nearest'})}else a.removeAttribute('aria-current')})}
+  links.forEach(function(a){a.addEventListener('click',function(){set(a.getAttribute('href').slice(1));lock=Date.now()})});
+  function onScroll(){if(Date.now()-lock<900)return;var navH=(document.querySelector('nav')||{}).offsetHeight||0,cur=null;secs.forEach(function(s){if(s.getBoundingClientRect().top<=navH+80)cur=s.id});if(cur)set(cur);else links.forEach(function(a){a.classList.remove('active')})}
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+})();
 </script>
 </body>
 </html>
