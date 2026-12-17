@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이력서 박용</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1622);--ink:light-dark(#16202c,#e8eef5);--mute:light-dark(#566475,#9fb0c3);--navy:#163a5f;--soft:light-dark(#eef3f8,#152335);--line:light-dark(#d5dee8,#28394d);--acc:light-dark(#c8402a,#ff7a5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Malgun Gothic","맑은 고딕","Noto Sans KR",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+h1,h2,h3{line-height:1.2;margin:0}
+h2{font-size:clamp(26px,4vw,38px);font-weight:800}
+h3{font-size:19px}
+p{margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+.kick{color:var(--acc);font-weight:700;font-size:15px;margin-bottom:8px}
+.lead{color:var(--mute);margin-top:10px;max-width:60ch}
+.scroll{overflow-x:auto}
+nav{position:sticky;top:0;z-index:5;background:var(--navy);}
+nav .wrap{display:flex;gap:22px;overflow-x:auto;padding-block:12px;white-space:nowrap}
+nav a{color:#dbe7f3;text-decoration:none;font-size:15px;flex:none}
+nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
+@media(max-width:900px){nav{position:static}}
+.hero{background:var(--navy);color:#fff;padding:56px 0 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:36px;align-items:end}
+.hero h1{font-size:clamp(44px,7vw,68px);font-weight:800;letter-spacing:.04em}
+.hero .tag{font-size:clamp(20px,2.6vw,26px);font-weight:700;margin-top:14px}
+.hero .sub{color:#b9cde2;margin-top:8px}
+.contact{display:flex;flex-wrap:wrap;gap:10px 26px;margin:28px 0 40px;font-size:16px}
+.contact a{color:#fff}
+.contact b{color:#9fc1e4;font-weight:400;margin-right:8px}
+.prods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-bottom:40px}
+.prods figure{margin:0;background:#fff;border-radius:10px;padding:14px;display:grid;grid-template-rows:150px auto;gap:8px;text-align:center}
+.prods img{width:100%;height:150px;object-fit:contain}
+.prods figcaption{color:#163a5f;font-weight:700;font-size:15px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.prods figure{grid-template-rows:110px auto}.prods img{height:110px}}
+.hist{display:grid;gap:14px;margin-top:30px}
+.job{display:grid;grid-template-columns:170px minmax(0,1fr) 96px;gap:20px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.job .d{color:var(--acc);font-weight:700}
+.job h3 a{color:inherit}
+.job .r{color:var(--mute);font-size:15px;margin:2px 0 6px}
+.job img{width:96px;height:80px;object-fit:contain;background:#fff;border-radius:6px}
+@media(max-width:640px){.job{grid-template-columns:minmax(0,1fr) 72px}.job .d{grid-column:1/-1}.job img{width:72px;height:64px}}
+.chain{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0}
+.chain span{background:var(--navy);color:#fff;padding:10px 18px;border-radius:999px;font-weight:700}
+.chain span:last-child{background:var(--acc)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.box{background:var(--soft);border-radius:10px;padding:22px}
+.box h3{margin-bottom:10px}
+ul{margin:0;padding-left:1.15em}
+li{margin:3px 0}
+.band{background:var(--soft)}
+.co{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;margin-top:28px}
+@media(max-width:820px){.co{grid-template-columns:minmax(0,1fr)}}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.meta span{border:1px solid var(--line);border-radius:6px;padding:4px 12px;font-size:15px;background:var(--bg)}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gal figure{margin:0;background:#fff;border-radius:8px;padding:10px;text-align:center;border:1px solid var(--line)}
+.gal img{width:100%;height:170px;object-fit:contain}
+.gal figcaption{font-size:14px;color:#3d4b5c;margin-top:4px}
+.biz{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:22px}
+.biz .box{background:var(--bg);border:1px solid var(--line)}
+.biz .t{display:inline-block;background:var(--navy);color:#fff;font-weight:800;padding:2px 12px;border-radius:5px;margin-bottom:8px}
+.biz .c{font-weight:700;margin-bottom:6px}
+.tl{display:grid;gap:0;margin-top:26px;border-left:3px solid var(--navy);padding-left:22px}
+.tl div{position:relative;padding:0 0 22px}
+.tl div::before{content:"";position:absolute;left:-31px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
+.tl b{color:var(--acc)}
+.note{margin-top:22px;padding:18px 22px;border-left:4px solid var(--acc);background:var(--soft);border-radius:0 8px 8px 0}
+.proc figure{margin:26px 0 0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}
+.proc img{width:100%;height:auto;display:block}
+.proc figcaption{color:#16202c;font-weight:700;padding:8px 4px 0}
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:28px 0}
+.steps div{background:var(--navy);color:#fff;border-radius:8px;padding:14px 10px;text-align:center;font-weight:700}
+.steps small{display:block;color:#9fc1e4;font-weight:400}
+@media(max-width:700px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.comp{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;margin-top:30px}
+.comp article{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.comp .n{color:var(--acc);font-weight:800;font-size:15px}
+.comp ol{margin:0;padding-left:1.3em}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{background:var(--soft);border-radius:5px;padding:3px 10px;font-size:14px}
+.lang{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;align-items:center}
+.bar{display:block;height:10px;border-radius:5px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--navy)}
+:root[data-theme=dark] .bar i{background:#6fa3d6}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .bar i{background:#6fa3d6}}
+footer{background:var(--navy);color:#fff;padding:60px 0}
+footer h2{font-size:clamp(26px,4vw,40px)}
+footer .cols{margin-top:28px}
+footer .box{background:rgba(255,255,255,.08)}
+footer a{color:#fff}
+footer .contact{margin-bottom:0}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <p class="kick" style="color:#ffb3a3">이력서 · 경력 프로필</p>
+      <h1>박용</h1>
+      <p class="tag">상품기획부터 개발 · 생산 · 수출입까지</p>
+      <p class="sub">2003 – 2025 | 영상 SW · IoT 보안카메라 · 반도체 장비 · 가전 제품</p>
+      <p class="contact"><span><b>전화</b><a href="tel:010-2335-7207">010-2335-7207</a></span><span><b>이메일</b><a href="mailto:parkyong@live.co.kr">parkyong@live.co.kr</a></span></p>
+    </div>
+    <div class="prods">
+      <figure><img src="img/food.webp" alt="음식물처리기"><figcaption>음식물처리기</figcaption></figure>
+      <figure><img src="img/cam.webp" alt="IoT 보안카메라"><figcaption>IoT 보안카메라</figcaption></figure>
+      <figure><img src="img/cmp_a.webp" alt="CMP 반도체 장비"><figcaption>CMP 반도체 장비</figcaption></figure>
+      <figure><img src="img/vhs.webp" alt="영상 캡처 소프트웨어"><figcaption>영상 캡처 소프트웨어</figcaption></figure>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="목차"><div class="wrap">
+  <a href="#career">경력 요약</a><a href="#strength">핵심 역량</a><a href="#wonil">원일이노텍</a><a href="#cts">씨티에스</a><a href="#olive">올리브앤도브</a><a href="#honest">정직한기술</a><a href="#process">업무 프로세스</a><a href="#competency">직무 역량</a><a href="#education">학력·어학·기술</a><a href="#contact">연락처</a>
+</div></nav>
+
+<main>
+<section id="career"><div class="wrap">
+  <p class="kick">Career history</p>
+  <h2>경력 요약</h2>
+  <div class="hist">
+    <div class="job"><p class="d">2024.03 – 2025.04</p><div><h3><a href="#wonil">㈜원일이노텍</a></h3><p class="r">부총경리 · 개발/경영</p><p>주재원으로 경영·인사, 음식물처리기 상품기획/개발, 생산·품질, 수출입을 담당</p></div><img src="img/food.webp" alt="음식물처리기"></div>
+    <div class="job"><p class="d">2022.10 – 2023.10</p><div><h3><a href="#cts">㈜씨티에스</a></h3><p class="r">해외영업팀 · 차/부장</p><p>CMP 반도체 장비·소모품 해외영업, 수출입, 장비 기술지원</p></div><img src="img/cmp_b.webp" alt="CMP 장비"></div>
+    <div class="job"><p class="d">2017.03 – 2018.08*</p><div><h3><a href="#olive">㈜올리브앤도브</a></h3><p class="r">경영지원팀 · 차/부장 (PM)</p><p>IoT 보안카메라 PM — 연구소 기술지원, 생산관리, 수출입, RMA</p></div><img src="img/cam.webp" alt="보안카메라"></div>
+    <div class="job"><p class="d">2003.10 – 2017.04</p><div><h3><a href="#honest">㈜정직한기술</a></h3><p class="r">부설연구소 · 책임연구원</p><p>영상 캡처·TV 수신 SW 개발에서 해외 생산·수출입, 보안카메라 프로젝트까지</p></div><img src="img/vhs.webp" alt="영상 캡처 소프트웨어"></div>
+  </div>
+</div></section>
+
+<section id="strength" class="band"><div class="wrap">
+  <p class="kick">핵심 역량</p>
+  <h2>제품의 시작부터 사후관리까지</h2>
+  <div class="chain"><span>상품기획</span><span>개발</span><span>생산</span><span>품질</span><span>수출입</span><span>판매</span><span>CS · RMA</span></div>
+  <p class="lead" style="margin-bottom:26px">상품기획 및 개발, 생산, 품질, 수출입, 판매, CS, RMA 제반 업무를 주관했습니다.</p>
+  <div class="cols">
+    <div class="box" style="background:var(--bg)"><h3>OEM · ODM · Retail</h3><ul><li>일본·중국·홍콩·대만·동남아에서 장기간 OEM/ODM 경험, 협력업체 보유</li><li>미국 Costco, SAMS, BestBuy 등 Retail 제품 납품 경험</li><li>일본·대만·홍콩·중국 현지 주재원 근무</li></ul></div>
+    <div class="box" style="background:var(--bg)"><h3>Hardware · Software</h3><ul><li>H/W, S/W 개발 경험 보유</li><li>F/W 초기 개발 지원</li><li>SMT, 사출물, 인쇄물, 전자부품(Chipset, cable) 경험과 지식</li></ul></div>
+    <div class="box" style="background:var(--bg)"><h3>인증 · 투자유치</h3><ul><li>KC, FCC, CE, CCC 전자파 인증 경험</li><li>투자유치 경험</li><li>대기업 고객 대상 개발·생산·납품 대응</li></ul></div>
+  </div>
+</div></section>
+
+<section id="wonil"><div class="wrap">
+  <p class="kick">2024.03 – 2025.04</p>
+  <h2>㈜원일이노텍 부총경리 — 가전 제조 개발·경영</h2>
+  <div class="meta"><span>제조무역</span><span>PC Case · 청소기 · 음식물처리기</span><span>연 매출 300억 · 직원 90명</span></div>
+  <div class="co">
+    <div class="box"><h3>담당 업무</h3><ul><li>경영·인사관리, 지사관리</li><li>상품기획/개발 (음식물처리기)</li><li>생산·품질관리</li><li>수출입, 주재원 근무</li><li>ODM·OEM·B2B 프로젝트 총괄 운영</li></ul></div>
+    <div class="gal" style="grid-template-columns:minmax(0,1fr)"><figure><img src="img/food.webp" alt="음식물처리기" style="height:220px"><figcaption>음식물처리기</figcaption></figure></div>
+  </div>
+  <div class="biz">
+    <div class="box"><span class="t">ODM</span><p class="c">자사 제품 개발</p><ul><li>음식물처리기 생산제조</li><li>FW, DS, HW 제반 업무 주관</li></ul></div>
+    <div class="box"><span class="t">OEM</span><p class="c">고객사: 팅크웨어 모바일</p><ul><li>음식물처리기 생산제조</li><li>개발·생산·품질·납품 주관</li></ul></div>
+    <div class="box"><span class="t">B2B</span><p class="c">고객사: 유한, 레드스톤, U2</p><ul><li>U2 컴퓨터 베젤 개발·납품 주관</li><li>기타 B2B 프로젝트 상품기획·생산제조 주관</li></ul></div>
+  </div>
+</div></section>
+
+<section id="cts" class="band"><div class="wrap">
+  <p class="kick">2022.10 – 2023.10</p>
+  <h2>㈜씨티에스 해외영업팀 — CMP 반도체 장비·소모품</h2>
+  <div class="co">
+    <div style="display:grid;gap:14px">
+      <div class="box" style="background:var(--bg)"><h3>회사 개요</h3><ul><li>반도체 장비(CMP) 제조, 2010년 설립, 비상장</li><li>연 매출 400억원 · 직원 15명</li></ul></div>
+      <div class="box" style="background:var(--bg)"><h3>담당 업무</h3><ul><li>해외영업, 수출입</li><li>장비 관련 기술지원 (보안사항)</li><li>해외 바이어 관리</li></ul></div>
+      <div class="box" style="background:var(--bg)"><h3>상세 업무</h3><ul><li>CMP 장비·소모품을 한국 3M, SK hynix, 미국 3M에 납품</li><li>CMP 장비를 중국 대학·연구소에 납품</li><li>장비 수출입·기술지원 주관</li></ul></div>
+    </div>
+    <div class="gal">
+      <figure><img src="img/cmp_b.webp" alt="CMP 장비"><figcaption>CMP 장비</figcaption></figure>
+      <figure><img src="img/cmp_a.webp" alt="CMP 장비"><figcaption>CMP 장비</figcaption></figure>
+      <figure><img src="img/cmp_c.webp" alt="CMP 장비"><figcaption>CMP 장비</figcaption></figure>
+      <figure><img src="img/cmp_d.webp" alt="CMP 장비"><figcaption>CMP 장비</figcaption></figure>
+    </div>
+  </div>
+</div></section>
+
+<section id="olive"><div class="wrap">
+  <p class="kick">2017.03 – 2018.08*</p>
+  <h2>㈜올리브앤도브 PM · 경영지원 — IoT 보안카메라 프로젝트</h2>
+  <div class="meta"><span>개발 소프트웨어 회사</span><span>2008 설립 · 비상장</span><span>연 매출 200억 · 직원 25명</span></div>
+  <div class="biz">
+    <div class="box"><span class="t">국내</span><p class="c">LG 가정용 보안카메라 (1세대)</p><p>F/W 초기 개발 지원 · 금형 DR/DFM · 해외 OEM 생산 · 고객사 CS, RMA Field 지원</p></div>
+    <div class="box"><span class="t">국내</span><p class="c">SKT 도어 카메라</p><p>F/W 초기 개발 지원 · 금형 DR/DFM · 해외 OEM 생산 · 기술지원, 생산관리</p></div>
+    <div class="box"><span class="t">미국</span><p class="c">Retail — 스마트 도어벨</p><p>F/W 초기 개발 지원 · 금형 DR/DFM · 해외 OEM 생산 · 기술지원, 생산관리</p></div>
+  </div>
+  <div class="co">
+    <div class="box"><h3>담당 범위</h3><ul><li>PM, 연구소 책임·기술지원 / 경영지원 차장: 생산관리, 수출입, RMA</li><li>금형 DR·DFM 주관, F/W 초기 개발 지원</li><li>해외 OEM 생산 제반 업무 주관, 고객사 CS·RMA Field 지원</li></ul></div>
+    <div class="gal">
+      <figure><img src="img/cam.webp" alt="보안카메라"><figcaption>보안카메라</figcaption></figure>
+      <figure><img src="img/bell.webp" alt="스마트 도어벨"><figcaption>스마트 도어벨</figcaption></figure>
+    </div>
+  </div>
+  <div class="note"><p><b>국내</b> 국내 개발 → 중국·대만·홍콩 생산 → 국내 통신 3사 납품까지 개발·생산·수출입을 주관</p><p><b>해외</b> 미국·유럽 판매 과정의 개발, 기술지원, 자재구매, 생산·품질관리, 통관·배송</p></div>
+</div></section>
+
+<section id="honest" class="band"><div class="wrap">
+  <p class="kick">2003.10 – 2017.04</p>
+  <h2>㈜정직한기술 연구소 — 영상 캡처·수신 소프트웨어 개발</h2>
+  <div class="meta"><span>소프트웨어 개발</span><span>1998 설립</span><span>연 매출 150억 · 직원 30명</span></div>
+  <div class="biz">
+    <div class="box"><img src="img/vhs.webp" alt="영상 캡처 장치" style="width:100%;height:150px;object-fit:contain;background:#fff;border-radius:6px"><span class="t" style="margin-top:12px">SW 개발</span><p class="c">영상 캡처 장치</p><ul><li>아날로그 신호를 디지털로 전환</li><li>VHS, TV, 캠코더 신호를 DVD, MPEG 포맷으로 변환</li></ul></div>
+    <div class="box"><img src="img/tvr.webp" alt="PC TV 수신카드" style="width:100%;height:150px;object-fit:contain;background:#fff;border-radius:6px"><span class="t" style="margin-top:12px">SW 개발</span><p class="c">PC TV 수신카드</p><ul><li>PC에서 TV 신호 수신 (RF 방식 리모컨 제어)</li><li>Time shift 실시간 녹화</li><li>MS 기본 포맷으로 영상 전환</li></ul></div>
+    <div class="box"><img src="img/nscreen.webp" alt="무선 영상 전송" style="width:100%;height:150px;object-fit:contain;background:#fff;border-radius:6px"><span class="t" style="margin-top:12px">PC Part 개발</span><p class="c">무선 영상 전송</p><ul><li>DLNA 방식으로 영상을 TV에 무선 전송</li><li>PC Part 담당</li></ul></div>
+  </div>
+  <h3 style="margin-top:44px;font-size:22px">영상 SW 개발에서 해외 생산·PM까지</h3>
+  <div class="tl">
+    <div><b>2004 – 2008 · 영상 캡처 개발</b><p>아날로그 영상을 디지털로 캡처하는 개발 분야에 종사</p></div>
+    <div><b>2008 – 2009 · 모바일 영상 캡처</b><p>삼성·LG 카메라 핸드폰용 프로그램의 영상 캡처 파트 개발에 참여</p></div>
+    <div><b>2010 – 2017 · 해외 생산·수출입</b><p>홍콩·대만·중국 현지 생산 — 시안선정, 기술지원, 생산·품질관리, 자재구매, 수출입 통관</p></div>
+    <div><b>2014 – 2015 · 보안카메라 PM</b><p>통신사 납품용 보안카메라 개발·생산 — H/W·F/W 기술지원, 품질관리, CVT·DVT, RMA</p></div>
+  </div>
+  <div class="note" style="background:var(--bg)"><p>영상 캡처 장치 기술을 기반으로 보안카메라와 IoT 제품으로 영역을 넓혀, 국내와 유럽·미국·일본 Retail 시장 납품까지 경험했습니다. 일본·대만·홍콩·중국에서 주재원으로도 근무했습니다.</p></div>
+</div></section>
+
+<section id="process" class="proc"><div class="wrap">
+  <p class="kick">업무 프로세스</p>
+  <h2>사업 확정부터 개발·양산 승인까지</h2>
+  <p class="lead">이 프로세스를 기반으로 PM, MD로서 다양한 가전·PC 주변기기의 기획, 개발, 생산, 수출입 제반 업무를 주관했습니다.</p>
+  <figure><img src="img/proc_oem.webp" alt="OEM 관련 주관 업무 Process 도식" loading="lazy"><figcaption>OEM 관련 주관 업무 Process</figcaption></figure>
+  <figure><img src="img/proc_b2b.webp" alt="B2B 관련 주관 업무 Process 도식" loading="lazy"><figcaption>B2B 관련 주관 업무 Process</figcaption></figure>
+</div></section>
+
+<section id="competency" class="band"><div class="wrap">
+  <p class="kick">직무 역량</p>
+  <h2>설계 검토부터 양산·품질까지</h2>
+  <p class="lead">하드웨어 제품화의 여섯 단계를 하나의 흐름으로 검증하고 관리합니다.</p>
+  <div class="steps"><div><small>01</small>칩셋 선정</div><div><small>02</small>PCB 검토</div><div><small>03</small>기구 검증</div><div><small>04</small>BOM·원가</div><div><small>05</small>생산 제조</div><div><small>06</small>품질 관리</div></div>
+  <div class="cols">
+    <div class="box" style="background:var(--bg)"><h3>개발 검토</h3><ul><li>칩셋 비교 분석 및 선정</li><li>PCB 기능 배치 타당성 검증</li><li>기구 내부 구조·호환성 검토</li></ul></div>
+    <div class="box" style="background:var(--bg)"><h3>원가 · 생산</h3><ul><li>BOM 작성 및 원가 산출</li><li>전자부품·금형·인쇄물 협력사 관리</li><li>양산 일정·품질 관리</li></ul></div>
+    <div class="box" style="background:var(--bg)"><h3>품질 관리</h3><ul><li>QA·QC·QE 체계 운영, AQL 검사</li><li>Fishbone(6M)·8D 원인 분석</li><li>6시그마 공정 개선</li></ul></div>
+  </div>
+  <div class="comp" id="comp"></div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <p class="kick">Education &amp; skills</p>
+  <h2>학력 · 어학 · 기술</h2>
+  <div class="cols" style="margin-top:28px">
+    <div class="box"><h3>학력</h3><p>길림 대학교 · 사무자동화</p><p style="color:var(--mute)">1996.09 – 2000.06</p></div>
+    <div class="box"><h3>해외 어학연수</h3><p>영국 · 몰타 · 이탈리아 · 말레이시아</p></div>
+    <div class="box"><h3>외국어 능력</h3><div class="lang"><span>중국어</span><span><span class="bar"><i style="width:100%"></i></span>상급</span><span>영어</span><span><span class="bar"><i style="width:66%"></i></span>중급</span><span>일어</span><span><span class="bar"><i style="width:33%"></i></span>하급</span></div></div>
+    <div class="box"><h3>컴퓨터 능력 · 기술스택</h3><p>Excel · MS Word · PowerPoint (상)</p><p>Visual C, Photoshop</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h2>상품기획에서 CS·RMA까지,<br>제품 전 과정을 연결합니다</h2>
+  <div class="cols">
+    <div class="box"><h3>개발</h3><p>영상 SW · 보안카메라<br>PC주변기기 및 가전제품</p></div>
+    <div class="box"><h3>생산</h3><p>해외 OEM/ODM 생산·품질</p></div>
+    <div class="box"><h3>수출입</h3><p>해외영업 · 통관 · 현지 주재</p></div>
+  </div>
+  <p style="margin-top:28px">입사 가능 시기: 확정 후 2주 (조정 가능)</p>
+  <p class="contact"><span><b>박용</b></span><span><b>전화</b><a href="tel:010-2335-7207">010-2335-7207</a></span><span><b>이메일</b><a href="mailto:parkyong@live.co.kr">parkyong@live.co.kr</a></span></p>
+</div></footer>
+
+<script>
+{
+const C=[
+ ['01 칩셋 선정','핵심 칩셋 비교 분석 및 선정','제품 요구 성능과 목표 원가를 기준으로 최적의 GPU·칩셋을 선정합니다.',['제품 요구 성능과 인터페이스를 사양으로 정의','칩셋 후보별 성능·전력·발열·단가 비교 분석','레퍼런스 디자인·SDK·기술 지원 수준 검토','리드타임·단종 일정을 고려한 공급 안정성 확인'],'검토 기준',['처리 성능','소비 전력 · 발열','칩셋 단가','개발 지원 환경','공급 안정성']],
+ ['02 PCB 검토','PCB 설계 기능 배치 타당성 검토','설계 단계에서 기능 블록 배치와 실장 구조의 타당성을 검증합니다.',['전원·메모리·I/O 등 기능 블록 배치 적합성 검토','신호 간섭(EMI·노이즈)과 발열을 고려한 배치 검토','기구 공간 대비 실장 면적·커넥터 위치 검증','SMT 공정·테스트 포인트 등 양산성 반영'],'검토 기준',['기능 블록 배치','신호 간섭 · EMI','발열 분산','실장 공간','양산성(DFM)']],
+ ['03 기구 검증','제품 내부 구조 설계 타당성 검증','제품 디자인의 내부 구조를 분석해 기능 구현과 부품 호환성을 확인합니다.',['외관 디자인 대비 PCB·부품 내부 배치 가능성 분석','부품 간 간섭·공차·체결 구조 검토로 호환성 확인','조립 순서와 작업성을 고려한 구조 검토','방열·내구성 등 기능 요구사항 충족 여부 검증'],'검토 기준',['내부 구조','부품 호환성','공차 · 간섭','조립성','기능 구현']],
+ ['04 BOM·원가','BOM 산출 및 원가 관리','부품 구성과 원가를 산출해 목표 원가 달성 여부를 확인합니다.',['회로·기구·포장 전 부품의 BOM 작성 및 버전 관리','부품별 견적 수집과 단가 비교로 원가 산출','목표 원가 대비 차이 분석 및 대체 부품 검토','금형비·가공비·포장비를 포함한 제품 총원가 확인'],'관리 항목',['BOM 작성 · 버전 관리','견적 비교','부품별 원가 산출','대체 부품 검토','제품 총원가']]
+];
+const ol=a=>'<ol>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ol>';
+const ch=a=>'<div class="chips">'+a.map(x=>'<span>'+x+'</span>').join('')+'</div>';
+let h=C.map(c=>`<article><p class="n">${c[0]}</p><h3>${c[1]}</h3><p style="color:var(--mute)">${c[2]}</p>${ol(c[3])}<b>${c[4]}</b>${ch(c[5])}</article>`).join('');
+h+=`<article><p class="n">05 생산 제조</p><h3>양산 및 협력사 생산 관리</h3><p style="color:var(--mute)">공정별 협력사를 선정하고 양산까지 일정과 품질을 관리합니다.</p>
+<div><b>전자부품</b><ul><li>PCB 회로</li><li>PCB-A (PCB 조립)</li></ul></div>
+<div><b>금형</b><ul><li>사출 금형 (Injection Mold)</li><li>프레스 금형 (Press Die)</li><li>다이캐스팅 금형 (Die-casting)</li><li>블로우 금형 (Blow Mold)</li></ul></div>
+<div><b>인쇄물</b><ul><li>패키지 (Package)</li><li>제품 인쇄물</li></ul></div>${ch(['공정별 협력사 선정','양산 일정 관리','입고 품질 관리'])}</article>`;
+h+=`<article><p class="n">06 품질 관리</p><h3>QA·QC·QE 품질 관리</h3><p style="color:var(--mute)">품질 체계를 운영하고, 불량의 근본 원인 분석과 재발 방지까지 관리합니다.</p>
+<div><b>품질 관리 체계 운영 (QA · QC · QE | AQL)</b><p>QA·QC·QE 단계별 품질 체계를 운영하고 AQL 기준으로 입고·출하 검사를 관리</p></div>
+<div><b>Fishbone 다이어그램 원인 분석 (6M)</b><p>Man·<wbr>Machine·<wbr>Material·<wbr>Method·<wbr>Measurement·<wbr>Mother Nature 6M 관점에서 불량 근본 원인 분석</p></div>
+<div><b>8D (8 Disciplines) 보고서</b><p>문제 정의부터 근본 원인, 시정 조치, 재발 방지까지 8단계로 품질 문제를 해결하고 보고</p></div>
+<div><b>6시그마 (Six Sigma | DMAIC)</b><p>정의·측정·분석·개선·관리(DMAIC) 절차로 공정 산포 개선 활동 수행</p></div></article>`;
+document.getElementById('comp').innerHTML=h;
+}
+</script>
+</body>
+</html>
