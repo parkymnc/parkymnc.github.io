@@ -26,7 +26,7 @@ nav a{color:#cfe6e8;text-decoration:none;font-size:15px;flex:none}
 nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
 nav a.active{background:#fff;color:#0b4650;font-weight:800;border-radius:999px;padding:2px 12px;margin:-2px -12px;text-decoration:none}
 nav a.active+a{margin-left:12px}
-@media(max-width:900px){nav{position:static}}
+@media(max-width:900px){nav{position:static}nav .wrap{overscroll-behavior-x:contain}}
 .hero{background:var(--deep);color:#fff;padding:60px 0 48px}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:36px;align-items:start}
 .hero h1{font-size:clamp(46px,7vw,72px);font-weight:800;letter-spacing:.12em}
@@ -44,7 +44,7 @@ nav a.active+a{margin-left:12px}
 :root[data-theme=dark] .kpi div{border-color:#5fb7bf}
 .kpi b{display:block;font-size:clamp(30px,4.5vw,46px);font-weight:800;line-height:1.1;color:var(--acc)}
 @media(max-width:640px){.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:28px}
 .card{border:1px solid var(--line);border-radius:10px;padding:20px;background:var(--bg)}
 .card h3{margin-bottom:8px}
 .axis{position:relative;margin-top:34px}
@@ -265,7 +265,7 @@ footer .grid .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,25
     <div class="card"><h3>국내 · 미국 납품</h3><p>CMP 장비·소모품을 한국 3M, SK hynix, 미국 3M에 납품</p></div>
     <div class="card"><h3>중국 납품</h3><p>CMP 반도체 장비를 중국 대학 및 연구소에 납품</p></div>
   </div>
-  <div class="gal" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-top:18px">
+  <div class="gal" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));margin-top:18px">
     <figure><img src="img/cmp_a.webp" alt="CTS XX-300"><figcaption>CTS XX-300</figcaption></figure>
     <figure><img src="img/cmp_c.webp" alt="CTS XX-200"><figcaption>CTS XX-200</figcaption></figure>
     <figure><img src="img/cmp_b.webp" alt="CTS XXX-X 2"><figcaption>CTS XXX-X 2</figcaption></figure>
@@ -317,7 +317,7 @@ footer .grid .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,25
     <div class="card"><h3>Management</h3><p>단계별 문서 양식으로 관리</p></div>
     <div class="card"><h3>DR1 · DR2</h3><p>금형 설계 리뷰 | 수정·확정 게이트</p></div>
   </div>
-  <figure><img src="img/proc_oem.webp" alt="OEM 사업 확정·개발 프로세스 문서" loading="lazy"></figure>
+  <figure><img src="img/proc_oem.webp" width="2000" height="1130" alt="OEM 사업 확정·개발 프로세스 문서" loading="lazy"></figure>
 
   <h2 style="margin-top:56px">B2B(Sourcing) 프로세스</h2>
   <p class="sub">사업성 평가부터 납품까지 5단계로 정리한 주관 업무 흐름</p>
@@ -326,7 +326,7 @@ footer .grid .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,25
     <div class="card"><h3>중국 → 본사</h3><p>양산 Sample(n차)을 현지 검토 후 본사 검토, NG 시 재작업</p></div>
     <div class="card"><h3>Management</h3><p>계획서 확정 품의, B2B 계약 문서화</p></div>
   </div>
-  <figure><img src="img/proc_b2b.webp" alt="B2B(Sourcing) 프로세스 문서" loading="lazy"></figure>
+  <figure><img src="img/proc_b2b.webp" width="2000" height="1053" alt="B2B(Sourcing) 프로세스 문서" loading="lazy"></figure>
 </div></section>
 </main>
 
@@ -377,7 +377,7 @@ document.getElementById('ph2').innerHTML=st([
   var links=[].slice.call(document.querySelectorAll('nav a[href^="#"]'));
   var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))}).filter(Boolean);
   var lock=0;
-  function set(id){links.forEach(function(a){var on=a.getAttribute('href')==='#'+id;a.classList.toggle('active',on);if(on){a.setAttribute('aria-current','true');a.scrollIntoView({block:'nearest',inline:'nearest'})}else a.removeAttribute('aria-current')})}
+  function set(id){links.forEach(function(a){var on=a.getAttribute('href')==='#'+id;a.classList.toggle('active',on);if(on){a.setAttribute('aria-current','true');var w=a.parentNode;if(a.offsetLeft<w.scrollLeft||a.offsetLeft+a.offsetWidth>w.scrollLeft+w.clientWidth)w.scrollLeft=a.offsetLeft-20}else a.removeAttribute('aria-current')})}
   links.forEach(function(a){a.addEventListener('click',function(){set(a.getAttribute('href').slice(1));lock=Date.now()})});
   function onScroll(){if(Date.now()-lock<900)return;var navH=(document.querySelector('nav')||{}).offsetHeight||0,cur=null;secs.forEach(function(s){if(s.getBoundingClientRect().top<=navH+80)cur=s.id});if(cur)set(cur);else links.forEach(function(a){a.classList.remove('active')})}
   addEventListener('scroll',onScroll,{passive:true});onScroll();
