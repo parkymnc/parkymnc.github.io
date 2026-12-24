@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.2" viewBox="0 0 33867 19050" preserveAspectRatio="xMidYMid" fill-rule="evenodd" stroke-width="28.222" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" xmlns:ooo="http://xml.openoffice.org/svg/export" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:presentation="http://sun.com/xmlns/staroffice/presentation" xmlns:smil="http://www.w3.org/2001/SMIL20/" xmlns:anim="urn:oasis:names:tc:opendocument:xmlns:animation:1.0" xmlns:svg="urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0" xml:space="preserve" xmlns:c2pa="http://c2pa.org/manifest">
+ <defs class="ClipPathGroup">
+  <clipPath id="presentation_clip_path" clipPathUnits="userSpaceOnUse">
+   <rect x="0" y="0" width="33867" height="19050"/>
+  </clipPath>
+  <clipPath id="presentation_clip_path_shrink" clipPathUnits="userSpaceOnUse">
+   <rect x="33" y="19" width="33800" height="19012"/>
+  </clipPath>
+ </defs>
+ <defs>
+  <g id="ooo:meta_slides" ooo:number-of-slides="1" ooo:start-slide-number="0">
+   <g id="ooo:meta_dummy_slide" ooo:slide="dummy-slide" ooo:master="dummy-master-page" ooo:background-visibility="hidden" ooo:master-objects-visibility="hidden" ooo:has-transition="false"/>
+   <g id="ooo:meta_slide_0" ooo:slide="id1" ooo:master="id2" ooo:display-name="B2B 양산 Sample은 본사검토와 고객 승인을 모두 통과해야 납품" ooo:date-time-visibility="hidden" ooo:footer-visibility="hidden" ooo:has-transition="true"/>
+  </g>
+ </defs>
+ <defs id="presentation-animations"/>
+ <defs>
+  
+ </defs>
+ <defs>
+  
+ </defs>
+ <defs>
+  
+ </defs>
+ <defs>
+  
+ </defs>
+ <defs class="TextShapeIndex">
+  <g ooo:slide="id1" ooo:id-list="id4 id5 id6 id7 id8 id9 id10 id11 id12 id13 id14 id15 id16 id17 id18 id19 id20 id21 id22 id23 id24 id25 id26 id27 id28 id29 id30 id31 id32"/>
+ </defs>
+ <defs class="EmbeddedBulletChars">
+  <g id="bullet-char-template-57356" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 580,1141 L 1163,571 580,0 -4,571 580,1141 Z"/>
+  </g>
+  <g id="bullet-char-template-57354" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 8,1128 L 1137,1128 1137,0 8,0 8,1128 Z"/>
+  </g>
+  <g id="bullet-char-template-10146" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 174,0 L 602,739 174,1481 1456,739 174,0 Z M 1358,739 L 309,1346 659,739 1358,739 Z"/>
+  </g>
+  <g id="bullet-char-template-10132" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 2015,739 L 1276,0 717,0 1260,543 174,543 174,936 1260,936 717,1481 1274,1481 2015,739 Z"/>
+  </g>
+  <g id="bullet-char-template-10007" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 0,-2 C -7,14 -16,27 -25,37 L 356,567 C 262,823 215,952 215,954 215,979 228,992 255,992 264,992 276,990 289,987 310,991 331,999 354,1012 L 381,999 492,748 772,1049 836,1024 860,1049 C 881,1039 901,1025 922,1006 886,937 835,863 770,784 769,783 710,716 594,584 L 774,223 C 774,196 753,168 711,139 L 727,119 C 717,90 699,76 672,76 641,76 570,178 457,381 L 164,-76 C 142,-110 111,-127 72,-127 30,-127 9,-110 8,-76 1,-67 -2,-52 -2,-32 -2,-23 -1,-13 0,-2 Z"/>
+  </g>
+  <g id="bullet-char-template-10004" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 285,-33 C 182,-33 111,30 74,156 52,228 41,333 41,471 41,549 55,616 82,672 116,743 169,778 240,778 293,778 328,747 346,684 L 369,508 C 377,444 397,411 428,410 L 1163,1116 C 1174,1127 1196,1133 1229,1133 1271,1133 1292,1118 1292,1087 L 1292,965 C 1292,929 1282,901 1262,881 L 442,47 C 390,-6 338,-33 285,-33 Z"/>
+  </g>
+  <g id="bullet-char-template-9679" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 813,0 C 632,0 489,54 383,161 276,268 223,411 223,592 223,773 276,916 383,1023 489,1130 632,1184 813,1184 992,1184 1136,1130 1245,1023 1353,916 1407,772 1407,592 1407,412 1353,268 1245,161 1136,54 992,0 813,0 Z"/>
+  </g>
+  <g id="bullet-char-template-8226" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 346,457 C 273,457 209,483 155,535 101,586 74,649 74,723 74,796 101,859 155,911 209,963 273,989 346,989 419,989 480,963 531,910 582,859 608,796 608,723 608,648 583,586 532,535 482,483 420,457 346,457 Z"/>
+  </g>
+  <g id="bullet-char-template-8211" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M -4,459 L 1135,459 1135,606 -4,606 -4,459 Z"/>
+  </g>
+  <g id="bullet-char-template-61548" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 173,740 C 173,903 231,1043 346,1159 462,1274 601,1332 765,1332 928,1332 1067,1274 1183,1159 1299,1043 1357,903 1357,740 1357,577 1299,437 1183,322 1067,206 928,148 765,148 601,148 462,206 346,322 231,437 173,577 173,740 Z"/>
+  </g>
+ </defs>
+ <defs>
+  <g id="dummy-master-page" ooo:name="dummy-master-page" class="Master_Slide">
+   <g id="bg-dummy-master-page" class="Background" visibility="hidden"/>
+   <g id="bo-dummy-master-page" class="BackgroundObjects" visibility="hidden"/>
+  </g>
+  <g id="id2" ooo:name="제목_슬라이드" class="Master_Slide">
+   <g id="bg-id2" class="Background">
+    <path fill="rgb(255,255,255)" stroke="none" d="M 16920,19036 L -13,19036 -13,-13 33853,-13 33853,19036 16920,19036 Z"/>
+   </g>
+   <g id="bo-id2" class="BackgroundObjects"/>
+  </g>
+ </defs>
+ <g class="DummySlide">
+  <g>
+   <g id="dummy-slide" class="Slide" clip-path="url(#presentation_clip_path)">
+    <g ooo:name="dummy-page" class="Page"/>
+   </g>
+  </g>
+ </g>
+ <use xlink:href="#bg-id2"/><use xlink:href="#bo-id2"/><g class="SlideGroup">
+  <g>
+   <g id="container-id1">
+    <g id="id1" class="Slide" clip-path="url(#presentation_clip_path)">
+     <g ooo:name="B2B_양산_Sample은_본사검토와_고객_승인을_모두_통과해야_납품" class="Page">
+      <g class="TitleText">
+       <g id="id4">
+        <rect class="BoundingBox" stroke="none" fill="none" x="1067" y="914" width="27686" height="1321"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="3199" y="1913"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="847px" font-weight="700" fill="rgb(43,52,103)" stroke="none" style="white-space: pre">B2B </tspan><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="847px" font-weight="700" fill="rgb(43,52,103)" stroke="none" style="white-space: pre">양산 </tspan><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="847px" font-weight="700" fill="rgb(43,52,103)" stroke="none" style="white-space: pre">Sample</tspan><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="847px" font-weight="700" fill="rgb(43,52,103)" stroke="none" style="white-space: pre">은 본사검토와 고객 승인을 모두 통과해야 납품</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id5">
+        <rect class="BoundingBox" stroke="none" fill="none" x="1091" y="2379" width="24130" height="778"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="1142" y="2993"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="564px" font-weight="700" fill="rgb(43,52,103)" stroke="none" style="white-space: pre">2) B2B(Sourcing) </tspan><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="564px" font-weight="700" fill="rgb(43,52,103)" stroke="none" style="white-space: pre">사업 </tspan><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="564px" font-weight="700" fill="rgb(43,52,103)" stroke="none" style="white-space: pre">/ </tspan><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="564px" font-weight="700" fill="rgb(43,52,103)" stroke="none" style="white-space: pre">개발 </tspan><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="564px" font-weight="700" fill="rgb(192,57,43)" stroke="none" style="white-space: pre">(</tspan><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="564px" font-weight="700" fill="rgb(192,57,43)" stroke="none" style="white-space: pre">개발부</tspan><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="564px" font-weight="700" fill="rgb(192,57,43)" stroke="none" style="white-space: pre">)</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id6">
+        <rect class="BoundingBox" stroke="none" fill="none" x="1142" y="3808" width="8512" height="13464"/>
+        <path fill="rgb(243,244,251)" stroke="none" d="M 1143,4215 L 1143,4215 C 1143,4144 1162,4074 1197,4012 1233,3950 1284,3899 1346,3863 1408,3827 1478,3809 1549,3809 L 9245,3809 9245,3809 C 9316,3809 9386,3828 9448,3863 9510,3899 9561,3950 9597,4012 9633,4074 9651,4144 9651,4215 L 9651,4215 9652,16864 9652,16864 C 9652,16935 9633,17005 9598,17067 9562,17129 9511,17180 9449,17216 9387,17252 9317,17270 9246,17270 L 1549,17271 1549,17271 C 1478,17271 1408,17252 1346,17217 1284,17181 1233,17130 1197,17068 1161,17006 1143,16936 1143,16865 L 1143,4215 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id7">
+        <rect class="BoundingBox" stroke="none" fill="none" x="1396" y="4038" width="8003" height="967"/>
+        <path fill="rgb(43,52,103)" stroke="none" d="M 1397,4521 L 1397,4521 C 1397,4436 1419,4353 1462,4280 1504,4206 1565,4145 1638,4103 1712,4061 1795,4039 1880,4039 L 8915,4039 8915,4039 C 9000,4039 9083,4061 9156,4104 9230,4146 9291,4207 9333,4280 9375,4354 9397,4437 9397,4522 L 9397,4522 9398,4521 9398,4521 C 9398,4606 9376,4689 9333,4762 9291,4836 9230,4897 9157,4939 9083,4981 9000,5004 8916,5004 L 1879,5004 1879,5004 C 1794,5004 1711,4982 1638,4939 1564,4897 1503,4836 1461,4763 1419,4689 1397,4606 1397,4522 L 1397,4521 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="3985" y="4718"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="494px" font-weight="700" fill="rgb(255,255,255)" stroke="none" style="white-space: pre">3. </tspan><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="494px" font-weight="700" fill="rgb(255,255,255)" stroke="none" style="white-space: pre">사업 확정</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id8">
+        <rect class="BoundingBox" stroke="none" fill="none" x="10032" y="3808" width="13591" height="13465"/>
+        <path fill="rgb(243,244,251)" stroke="none" d="M 10033,4215 L 10033,4215 C 10033,4144 10052,4074 10087,4012 10123,3950 10174,3899 10236,3863 10298,3827 10368,3809 10439,3809 L 23215,3809 23215,3809 C 23286,3809 23356,3828 23418,3863 23480,3899 23531,3950 23567,4012 23603,4074 23621,4144 23621,4215 L 23621,4215 23622,16864 23622,16864 C 23622,16935 23603,17005 23568,17067 23532,17129 23481,17180 23419,17216 23357,17252 23287,17270 23216,17270 L 10439,17271 10439,17271 C 10368,17271 10298,17252 10236,17217 10174,17181 10123,17130 10087,17068 10051,17006 10033,16936 10033,16865 L 10033,4215 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id9">
+        <rect class="BoundingBox" stroke="none" fill="none" x="10286" y="4038" width="13083" height="967"/>
+        <path fill="rgb(43,52,103)" stroke="none" d="M 10287,4521 L 10287,4521 C 10287,4436 10309,4353 10352,4280 10394,4206 10455,4145 10528,4103 10602,4061 10685,4039 10769,4039 L 22885,4039 22885,4039 C 22970,4039 23053,4061 23126,4104 23200,4146 23261,4207 23303,4280 23345,4354 23368,4437 23368,4522 L 23368,4522 23368,4521 23368,4521 C 23368,4606 23346,4689 23303,4762 23261,4836 23200,4897 23127,4939 23053,4981 22970,5004 22886,5004 L 10769,5004 10769,5004 C 10684,5004 10601,4982 10528,4939 10454,4897 10393,4836 10351,4763 10309,4689 10286,4606 10286,4522 L 10287,4521 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="14331" y="4718"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="494px" font-weight="700" fill="rgb(255,255,255)" stroke="none" style="white-space: pre">4. </tspan><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="494px" font-weight="700" fill="rgb(255,255,255)" stroke="none" style="white-space: pre">양산 </tspan><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="494px" font-weight="700" fill="rgb(255,255,255)" stroke="none" style="white-space: pre">Sample </tspan><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="494px" font-weight="700" fill="rgb(255,255,255)" stroke="none" style="white-space: pre">검토</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id10">
+        <rect class="BoundingBox" stroke="none" fill="none" x="24001" y="3808" width="8714" height="13465"/>
+        <path fill="rgb(243,244,251)" stroke="none" d="M 24002,4215 L 24002,4215 C 24002,4144 24021,4074 24056,4012 24092,3950 24143,3899 24205,3863 24267,3827 24337,3809 24408,3809 L 32307,3809 32307,3809 C 32378,3809 32448,3828 32510,3863 32572,3899 32623,3950 32659,4012 32695,4074 32713,4144 32713,4215 L 32713,4215 32714,16864 32714,16864 C 32714,16935 32695,17005 32660,17067 32624,17129 32573,17180 32511,17216 32449,17252 32379,17270 32308,17270 L 24408,17271 24408,17271 C 24337,17271 24267,17252 24205,17217 24143,17181 24092,17130 24056,17068 24020,17006 24002,16936 24002,16865 L 24002,4215 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id11">
+        <rect class="BoundingBox" stroke="none" fill="none" x="24255" y="4038" width="8206" height="968"/>
+        <path fill="rgb(43,52,103)" stroke="none" d="M 24256,4521 L 24256,4521 C 24256,4436 24278,4353 24321,4280 24363,4206 24424,4145 24497,4103 24571,4061 24654,4039 24739,4039 L 31977,4039 31977,4039 C 32062,4039 32145,4061 32218,4104 32292,4146 32353,4207 32395,4280 32437,4354 32460,4437 32460,4522 L 32460,4522 32460,4521 32460,4521 C 32460,4606 32438,4689 32395,4762 32353,4836 32292,4897 32219,4939 32145,4981 32062,5004 31978,5004 L 24738,5004 24738,5004 C 24653,5004 24570,4982 24497,4939 24423,4897 24362,4836 24320,4763 24278,4689 24256,4606 24256,4522 L 24256,4521 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="27516" y="4718"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="494px" font-weight="700" fill="rgb(255,255,255)" stroke="none" style="white-space: pre">5. </tspan><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="494px" font-weight="700" fill="rgb(255,255,255)" stroke="none" style="white-space: pre">납품</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id12">
+        <rect class="BoundingBox" stroke="none" fill="none" x="1574" y="9523" width="3685" height="2796"/>
+        <path fill="rgb(217,222,246)" stroke="none" d="M 1575,10026 L 1575,10026 C 1575,9938 1598,9851 1642,9775 1687,9698 1750,9635 1826,9590 1903,9546 1990,9523 2078,9523 L 4755,9524 4755,9524 C 4843,9524 4930,9547 5006,9591 5083,9636 5146,9699 5191,9775 5235,9852 5258,9939 5258,10027 L 5258,10027 5258,11815 5258,11815 C 5258,11903 5235,11990 5191,12066 5146,12143 5083,12206 5007,12251 4930,12295 4843,12318 4755,12318 L 2077,12318 2077,12318 C 1989,12318 1902,12295 1826,12251 1749,12206 1686,12143 1641,12067 1597,11990 1574,11903 1574,11815 L 1575,10026 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="2624" y="10553"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="459px" font-weight="700" fill="rgb(34,43,54)" stroke="none" style="white-space: pre">Project</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="2063" y="11104"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="459px" font-weight="700" fill="rgb(34,43,54)" stroke="none" style="white-space: pre">계획서 확정</tspan><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="459px" font-weight="700" fill="rgb(34,43,54)" stroke="none" style="white-space: pre">/</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="2958" y="11655"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="459px" font-weight="700" fill="rgb(34,43,54)" stroke="none" style="white-space: pre">품의</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id13">
+        <rect class="BoundingBox" stroke="none" fill="none" x="6094" y="9523" width="3050" height="2796"/>
+        <path fill="rgb(217,222,246)" stroke="none" d="M 6095,10026 L 6095,10026 C 6095,9938 6118,9851 6162,9775 6207,9698 6270,9635 6346,9590 6423,9546 6510,9523 6598,9523 L 8640,9524 8640,9524 C 8728,9524 8815,9547 8891,9591 8968,9636 9031,9699 9076,9775 9120,9852 9143,9939 9143,10027 L 9143,10027 9143,11815 9143,11815 C 9143,11903 9120,11990 9076,12066 9031,12143 8968,12206 8892,12251 8815,12295 8728,12318 8640,12318 L 6597,12318 6597,12318 C 6509,12318 6422,12295 6346,12251 6269,12206 6206,12143 6161,12067 6117,11990 6094,11903 6094,11815 L 6095,10026 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="7135" y="10821"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="494px" font-weight="700" fill="rgb(34,43,54)" stroke="none" style="white-space: pre">B2B</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="7122" y="11414"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="494px" font-weight="700" fill="rgb(34,43,54)" stroke="none" style="white-space: pre">계약</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id14">
+        <rect class="BoundingBox" stroke="none" fill="none" x="10463" y="9523" width="3304" height="2796"/>
+        <path fill="rgb(217,222,246)" stroke="none" d="M 10464,10026 L 10464,10026 C 10464,9938 10487,9851 10531,9775 10576,9698 10639,9635 10715,9590 10792,9546 10879,9523 10967,9523 L 13263,9524 13263,9524 C 13351,9524 13438,9547 13514,9591 13591,9636 13654,9699 13699,9775 13743,9852 13766,9939 13766,10027 L 13766,10027 13766,11815 13766,11815 C 13766,11903 13743,11990 13699,12066 13654,12143 13591,12206 13515,12251 13438,12295 13351,12318 13263,12318 L 10966,12318 10966,12318 C 10878,12318 10791,12295 10715,12251 10638,12206 10575,12143 10530,12067 10486,11990 10463,11903 10463,11815 L 10464,10026 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="11618" y="10525"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="494px" font-weight="700" fill="rgb(34,43,54)" stroke="none" style="white-space: pre">양산</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="11212" y="11118"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="494px" font-weight="700" fill="rgb(34,43,54)" stroke="none" style="white-space: pre">Sample</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="11403" y="11711"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="494px" font-weight="700" fill="rgb(34,43,54)" stroke="none" style="white-space: pre">(n</tspan><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="494px" font-weight="700" fill="rgb(34,43,54)" stroke="none" style="white-space: pre">차</tspan><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="494px" font-weight="700" fill="rgb(34,43,54)" stroke="none" style="white-space: pre">)</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id15">
+        <rect class="BoundingBox" stroke="none" fill="none" x="14478" y="9143" width="3684" height="3557"/>
+        <path fill="rgb(255,217,138)" stroke="none" d="M 14478,10921 L 16319,9143 18161,10921 16319,12699 14478,10921 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="15861" y="10829"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="459px" font-weight="700" fill="rgb(34,43,54)" stroke="none" style="white-space: pre">본사</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="15861" y="11380"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="459px" font-weight="700" fill="rgb(34,43,54)" stroke="none" style="white-space: pre">검토</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id16">
+        <rect class="BoundingBox" stroke="none" fill="none" x="19050" y="9143" width="4116" height="3558"/>
+        <path fill="rgb(255,217,138)" stroke="none" d="M 19050,10921 L 21107,9143 23165,10921 21107,12699 19050,10921 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="20683" y="10582"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="423px" font-weight="700" fill="rgb(34,43,54)" stroke="none" style="white-space: pre">고객</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="20129" y="11090"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="423px" font-weight="700" fill="rgb(34,43,54)" stroke="none" style="white-space: pre">최종평가</tspan><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="423px" font-weight="700" fill="rgb(34,43,54)" stroke="none" style="white-space: pre">/</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="20683" y="11598"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="423px" font-weight="700" fill="rgb(34,43,54)" stroke="none" style="white-space: pre">승인</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id17">
+        <rect class="BoundingBox" stroke="none" fill="none" x="24585" y="9523" width="3304" height="2796"/>
+        <path fill="rgb(217,222,246)" stroke="none" d="M 24586,10026 L 24586,10026 C 24586,9938 24609,9851 24653,9775 24698,9698 24761,9635 24837,9590 24914,9546 25001,9523 25089,9523 L 27385,9524 27385,9524 C 27473,9524 27560,9547 27636,9591 27713,9636 27776,9699 27821,9775 27865,9852 27888,9939 27888,10027 L 27888,10027 27888,11815 27888,11815 C 27888,11903 27865,11990 27821,12066 27776,12143 27713,12206 27637,12251 27560,12295 27473,12318 27385,12318 L 25088,12318 25088,12318 C 25000,12318 24913,12295 24837,12251 24760,12206 24697,12143 24652,12067 24608,11990 24585,11903 24585,11815 L 24586,10026 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="25753" y="10525"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="494px" font-weight="700" fill="rgb(34,43,54)" stroke="none" style="white-space: pre">B2B</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="25378" y="11118"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="494px" font-weight="700" fill="rgb(34,43,54)" stroke="none" style="white-space: pre">Project</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="25740" y="11711"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="494px" font-weight="700" fill="rgb(34,43,54)" stroke="none" style="white-space: pre">완료</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id18">
+        <rect class="BoundingBox" stroke="none" fill="none" x="28903" y="9523" width="3304" height="2796"/>
+        <path fill="rgb(43,52,103)" stroke="none" d="M 28904,10026 L 28904,10026 C 28904,9938 28927,9851 28971,9775 29016,9698 29079,9635 29155,9590 29232,9546 29319,9523 29407,9523 L 31703,9524 31703,9524 C 31791,9524 31878,9547 31954,9591 32031,9636 32094,9699 32139,9775 32183,9852 32206,9939 32206,10027 L 32206,10027 32206,11815 32206,11815 C 32206,11903 32183,11990 32139,12066 32094,12143 32031,12206 31955,12251 31878,12295 31791,12318 31703,12318 L 29406,12318 29406,12318 C 29318,12318 29231,12295 29155,12251 29078,12206 29015,12143 28970,12067 28926,11990 28903,11903 28903,11815 L 28904,10026 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="29830" y="10821"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="494px" font-weight="700" fill="rgb(255,255,255)" stroke="none" style="white-space: pre">양산 </tspan><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="494px" font-weight="700" fill="rgb(255,255,255)" stroke="none" style="white-space: pre">/</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="30058" y="11414"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="494px" font-weight="700" fill="rgb(255,255,255)" stroke="none" style="white-space: pre">납품</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id19">
+        <rect class="BoundingBox" stroke="none" fill="none" x="5257" y="10816" width="840" height="211"/>
+        <path fill="none" stroke="rgb(89,98,140)" stroke-width="53" stroke-linejoin="miter" d="M 5257,10921 L 5900,10921"/>
+        <path fill="rgb(89,98,140)" stroke="none" d="M 6096,10921 L 5886,11026 5886,10816 6096,10921 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id20">
+        <rect class="BoundingBox" stroke="none" fill="none" x="9143" y="10816" width="1323" height="211"/>
+        <path fill="none" stroke="rgb(89,98,140)" stroke-width="53" stroke-linejoin="miter" d="M 9143,10921 L 10269,10921"/>
+        <path fill="rgb(89,98,140)" stroke="none" d="M 10465,10921 L 10255,11026 10255,10816 10465,10921 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id21">
+        <rect class="BoundingBox" stroke="none" fill="none" x="13765" y="10816" width="714" height="212"/>
+        <path fill="none" stroke="rgb(89,98,140)" stroke-width="53" stroke-linejoin="miter" d="M 13766,10921 L 14282,10922"/>
+        <path fill="rgb(89,98,140)" stroke="none" d="M 14478,10922 L 14268,11027 14268,10817 14478,10922 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id22">
+        <rect class="BoundingBox" stroke="none" fill="none" x="18160" y="10817" width="891" height="211"/>
+        <path fill="none" stroke="rgb(89,98,140)" stroke-width="53" stroke-linejoin="miter" d="M 18160,10922 L 18854,10922"/>
+        <path fill="rgb(89,98,140)" stroke="none" d="M 19050,10922 L 18840,11027 18840,10817 19050,10922 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id23">
+        <rect class="BoundingBox" stroke="none" fill="none" x="23163" y="10816" width="1425" height="212"/>
+        <path fill="none" stroke="rgb(89,98,140)" stroke-width="53" stroke-linejoin="miter" d="M 23164,10922 L 24391,10921"/>
+        <path fill="rgb(89,98,140)" stroke="none" d="M 24587,10921 L 24377,11026 24377,10816 24587,10921 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id24">
+        <rect class="BoundingBox" stroke="none" fill="none" x="27888" y="10816" width="1018" height="211"/>
+        <path fill="none" stroke="rgb(89,98,140)" stroke-width="53" stroke-linejoin="miter" d="M 27888,10921 L 28709,10921"/>
+        <path fill="rgb(89,98,140)" stroke="none" d="M 28905,10921 L 28695,11026 28695,10816 28905,10921 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id25">
+        <rect class="BoundingBox" stroke="none" fill="none" x="10463" y="12774" width="3304" height="916"/>
+        <path fill="rgb(252,228,214)" stroke="none" d="M 10464,12939 L 10464,12939 C 10464,12910 10472,12882 10486,12857 10500,12832 10521,12811 10546,12797 10571,12782 10600,12774 10629,12774 L 13601,12775 13601,12775 C 13630,12775 13658,12783 13683,12797 13708,12811 13729,12832 13743,12857 13758,12882 13766,12911 13766,12940 L 13766,12940 13766,13524 13766,13524 C 13766,13553 13758,13581 13744,13606 13730,13631 13709,13652 13684,13666 13659,13681 13630,13689 13601,13689 L 10628,13689 10628,13689 C 10599,13689 10571,13681 10546,13667 10521,13653 10500,13632 10486,13607 10471,13582 10463,13553 10463,13524 L 10464,12939 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="11206" y="13400"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="423px" font-weight="700" fill="rgb(34,43,54)" stroke="none" style="white-space: pre">중국 검토</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id26">
+        <rect class="BoundingBox" stroke="none" fill="none" x="12468" y="7847" width="3880" height="1679"/>
+        <path fill="none" stroke="rgb(192,57,43)" stroke-width="53" stroke-linejoin="round" d="M 16320,9143 L 16320,7874 12573,7874 12573,9329"/>
+        <path fill="rgb(192,57,43)" stroke="none" d="M 12573,9525 L 12468,9315 12678,9315 12573,9525 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id27">
+        <rect class="BoundingBox" stroke="none" fill="none" x="11579" y="6577" width="9556" height="2949"/>
+        <path fill="none" stroke="rgb(192,57,43)" stroke-width="53" stroke-linejoin="round" d="M 21107,9143 L 21107,6604 11684,6604 11684,9329"/>
+        <path fill="rgb(192,57,43)" stroke="none" d="M 11684,9525 L 11579,9315 11789,9315 11684,9525 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id28">
+        <rect class="BoundingBox" stroke="none" fill="none" x="13461" y="7201" width="1524" height="609"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="13904" y="7674"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="423px" font-weight="700" fill="rgb(192,57,43)" stroke="none" style="white-space: pre">NG</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id29">
+        <rect class="BoundingBox" stroke="none" fill="none" x="16763" y="5931" width="1524" height="609"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="17206" y="6404"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="423px" font-weight="700" fill="rgb(192,57,43)" stroke="none" style="white-space: pre">NG</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id30">
+        <rect class="BoundingBox" stroke="none" fill="none" x="18034" y="10096" width="1143" height="609"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="18231" y="10569"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="423px" font-weight="700" fill="rgb(31,58,199)" stroke="none" style="white-space: pre">Yes</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id31">
+        <rect class="BoundingBox" stroke="none" fill="none" x="22987" y="10096" width="1143" height="609"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="23184" y="10569"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="423px" font-weight="700" fill="rgb(31,58,199)" stroke="none" style="white-space: pre">Yes</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id32">
+        <rect class="BoundingBox" stroke="none" fill="none" x="28700" y="2285" width="4066" height="866"/>
+        <path fill="rgb(43,52,103)" stroke="none" d="M 28701,2717 L 28701,2717 C 28701,2641 28721,2567 28759,2501 28797,2435 28851,2381 28917,2343 28983,2305 29057,2285 29133,2285 L 32333,2285 32333,2285 C 32409,2285 32483,2305 32549,2343 32615,2381 32669,2435 32707,2501 32745,2567 32765,2641 32765,2717 L 32765,2717 32765,2717 32765,2717 C 32765,2793 32745,2867 32707,2933 32669,2999 32615,3053 32549,3091 32483,3129 32409,3149 32333,3149 L 29133,3149 29133,3149 C 29057,3149 28983,3129 28917,3091 28851,3053 28797,2999 28759,2933 28721,2867 28701,2793 28701,2717 L 28701,2717 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="29898" y="2885"><tspan font-family="'맑은 고딕','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" font-size="423px" font-weight="700" fill="rgb(255,255,255)" stroke="none" style="white-space: pre">Process</tspan></tspan></tspan></text>
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ 
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyZjgxYzEwOS0zMjcyLTRlYTktYTFlYy1hZjljMmQ1ODhkNDkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOvtbvwJbXw+9WfsbN5zvU8AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo1NzczYWYzNS04MjVjLTRlOWMtYWIxOC02NDE5ZDNhNmQ1YjJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNokPUQrGYD5Lyzt+hIdp398wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggO59EgPzhCn5a9fzuoPVhkLExAgIeT6YLytsHs16oOH2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaOuuYiR89u9vqgsMIH8Q3aYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIK8ClsIed5oFUe04BRD+nazeiAoskevC6bnFVNXIcskeZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GYjrZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjJmODFjMTA5LTMyNzItNGVhOS1hMWVjLWFmOWMyZDU4OGQ0OS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQ4NDk1NWUwLWM1YjAtNGU0NS1iZDFhLTRkN2RiMGE2OGYzOXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCA7n0SA/OEKflr1/O6g9WGQsTECAh5PpgvK2wezXqg4faJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggA9IMTK4AcBpVeA7Tv4sjo4H86APcaEeDgG0ulotRZTmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg7fejELh6mxgYe31ZHuyzvnUjd3fCFTLrtnSlqO8i27N0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQG+YXt9+9nhVRhm2mLJau46FGhlKpIJtNuY7LM8GEewweZiOsEBkDy7RqvxT94tOokSPJG1ijLhXk221VzDhBNE=</c2pa:manifest></metadata></svg>
